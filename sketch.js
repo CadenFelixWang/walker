@@ -18,11 +18,11 @@ let newB
 function setup() {
   createCanvas(windowWidth, windowHeight);
   background(0);
-x = random(0,width)
-y = random(0,height)
-r = random(255)  
-g = random(255)
-b = random(255)
+  x = random(0,width)
+  y = random(0,height)
+  r = random(255)  
+  g = random(255)
+  b = random(255)
 
 }
 
@@ -49,7 +49,7 @@ if(newR>255){
   newR = 255
 }
 if(newR<0) {
-newX = 0
+newR= 0
 }
 if(newG>255){
   newG = 255
@@ -60,7 +60,7 @@ newG = 0
   newB = 255
 }
 if(newB<0) {
-newB = 0
+  newB = 0
 }
 
 stroke(newR,newG,newB)
