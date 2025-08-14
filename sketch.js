@@ -2,8 +2,8 @@
 
 let newX
 let newY
-let shift = 10
-let strokeShift = 10
+let shift = 5
+let strokeShift = 1
 let newStroke
 let r
 let g
@@ -93,5 +93,7 @@ if(newY<0) {
 line(x,y,newX,newY)
 x=newX
 y=newY
-
+r=newR
+g=newG
+b=newB
 }
